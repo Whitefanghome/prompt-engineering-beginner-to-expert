@@ -1,0 +1,1 @@
+Open index.html by double-clicking it. No server or internet connection is required. The reader includes the complete guide, templates, exercises, search, keyboard navigation, dark mode, zoom, fullscreen, continuous mode, presentation mode, and saved position.

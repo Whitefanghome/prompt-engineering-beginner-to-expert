@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+*.inspect.ndjson
+prompt-engineering-offline-reader/.DS_Store
